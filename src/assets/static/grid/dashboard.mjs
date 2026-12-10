@@ -39,7 +39,7 @@ function render() {
 }
 async function load() {
   try {
-    const response = await fetch(new URL('./data.json', import.meta.url));
+    const response = await fetch(new URL('./assets/static/grid/data.json', document.baseURI));
     if (!response.ok) throw new Error('Data unavailable');
     runs = await response.json();
     for (const name of new Set(runs.map(run => run.scenario))) scenario.add(new Option(name, name));
