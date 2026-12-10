@@ -1,0 +1,58 @@
+[
+  {
+    "id": "GT-101",
+    "scenario": "Nominal grid",
+    "controller": "Fixed PI",
+    "settlingMs": 55,
+    "targetMs": 40
+  },
+  {
+    "id": "GT-102",
+    "scenario": "Nominal grid",
+    "controller": "Adaptive PI",
+    "settlingMs": 38,
+    "targetMs": 40
+  },
+  {
+    "id": "GT-103",
+    "scenario": "Voltage sag",
+    "controller": "Fixed PI",
+    "settlingMs": 23,
+    "targetMs": 25
+  },
+  {
+    "id": "GT-104",
+    "scenario": "Voltage sag",
+    "controller": "Adaptive PI",
+    "settlingMs": 18,
+    "targetMs": 25
+  },
+  {
+    "id": "GT-105",
+    "scenario": "Frequency step",
+    "controller": "Fixed PI",
+    "settlingMs": 46,
+    "targetMs": 40
+  },
+  {
+    "id": "GT-106",
+    "scenario": "Frequency step",
+    "controller": "Adaptive PI",
+    "settlingMs": 34,
+    "targetMs": 40
+  },
+  {
+    "id": "GT-107",
+    "scenario": "Harmonic injection",
+    "controller": "Fixed PI",
+    "settlingMs": 69,
+    "targetMs": 50
+  },
+  {
+    "id": "GT-108",
+    "scenario": "Harmonic injection",
+    "controller": "Adaptive PI",
+    "settlingMs": 58,
+    "targetMs": 50
+  }
+]
